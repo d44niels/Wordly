@@ -1,4 +1,7 @@
-# Wordly offline
+# Wordly
+App for learning vocabulary, made with AI.
+
+## Offline-Fassung
 
 Offline-Fassung des Claude-Artifacts «Wordly». Die Quelle ist immer das Artifact.
 
